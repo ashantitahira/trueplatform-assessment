@@ -1,0 +1,51 @@
+first_name,last_name,email,hire_date,department,salary,employee_id
+Christopher,Wilson,,08-09-2024,  OPERATIONS  ,,EMP1000
+William,Davis,william.davis@business.net,17-07-2019,Customer Support,142318,EMP1001
+Christopher,Johnson,christopher.johnson@company.com,07/27/2019,HR,83085,EMP1002
+Jessica,Thomas,jessica.thomas@company.com,11/11/2025,Finance,134218,EMP1003
+John,Taylor,john.taylor@company.com,13-09-2024,IT,94248,EMP1004
+Nicole,Taylor,nicole.taylor@example.org,05/19/2016,Sales,71566,EMP1005
+Ashley,Jackson,ashley.jackson@company.com,25-04-2024,Marketing,98615,EMP1006
+Jane,Jackson,jane.jackson@company.com,12/05/2017,Marketing,70237,EMP1007
+Michael,Miller,michael.miller@company.com,2024-05-17,  Marketing  ,137042,EMP1008
+William,Miller,william.miller@company.com,29-06-2020,Sales,140624,EMP1009
+Michael,Johnson,MICHAEL.JOHNSON@EXAMPLE.ORG,17-03-2020,Marketing,120898,EMP1010
+Ashley,Hernandez,ashley.hernandez@company.com,2025-01-04,Finance,105001,EMP1011
+David,Miller,david.miller@example.org,09/15/2024,MARKETING,123281,EMP1012
+Emily,Brown,emily.brown@example.org,2019-01-29,Engineering,52001,EMP1013
+Ashley,Jackson,ashley.jackson@company.com,03/20/2019,Finance,104595,EMP1014
+Daniel,Jones,  daniel.jones@business.net  ,20-11-2017,IT,147055,EMP1015
+John,Anderson,john.anderson@business.net,07/03/2017,  Marketing  ,117002,EMP1016
+John,Davis,john.davis@business.net,2017-11-13,HR,49990,EMP1017
+Emily,Lopez,emily.lopez@company.com,05-09-2022,Marketing,90174,EMP1018
+Emily,Thomas,emily.thomas@example.org,2024-12-09,Finance,144076,EMP1019
+Melissa,Thomas,MELISSA.THOMAS@COMPANY.COM,2019-09-23,Marketing,"$110,908",EMP1020
+Emily,Moore,emily.moore@business.net,2017-03-02,Operations,80012,EMP1021
+James,Rodriguez,james.rodriguez@company.com,23-01-2022,Customer Support,66268,EMP1022
+Daniel,Wilson,daniel.wilson@company.com,2022-05-29,Sales,80170,EMP1023
+Nicole,Jackson,nicole.jackson@company.com,03/29/2022,  FINANCE  ,75528,EMP1024
+William,Moore,william.moore@example.org,2023-05-31,HR,,EMP1025
+Michelle,Wilson,michelle.wilson@company.com,01/19/2023,HR,64134,EMP1026
+John,Smith,john.smith@company.com,13-10-2022,Finance,86452,EMP1027
+Amanda,Anderson,amanda.anderson@example.org,2017-06-02,R&D,52848,EMP1028
+Amanda,Wilson,amanda.wilson@company.com,2016-08-18,IT,71269,EMP1029
+Nicole,Johnson,,2017-09-04,HR,78137,EMP1030
+David,Jackson,david.jackson@company.com,21-01-2017,Engineering,141038,EMP1031
+Michelle,Thomas,michelle.thomas@business.net,24-05-2019,  Engineering  ,93826,EMP1032
+Amanda,Moore,amanda.moore@company.com,05-08-2016,Operations,44093,EMP1033
+Michael,Garcia,michael.garcia@example.org,26-05-2023,Sales,76531,EMP1034
+Amanda,Rodriguez,amanda.rodriguez@example.org,02/26/2017,Operations,55354,EMP1035
+William,Anderson,william.anderson@business.net,03/21/2025,R&D,98309,EMP1036
+Christopher,Thomas,christopher.thomas@business.net,2023-02-07,IT,133494,EMP1037
+Jane,Moore,jane.moore@company.com,18-06-2022,HR,43798,EMP1038
+Matthew,Smith,matthew.smith@business.net,2020-06-22,Operations,128935,EMP1039
+Jane,Hernandez,JANE.HERNANDEZ@EXAMPLE.ORG,13-04-2018,  Sales  ,"$113,481",EMP1040
+Matthew,Martinez,matthew.martinez@business.net,09/03/2016,Finance,147155,EMP1041
+Sarah,Anderson,sarah.anderson@example.org,08/02/2025,Operations,62845,EMP1042
+Jane,Jones,jane.jones@example.org,2022-11-18,Engineering,109520,EMP1043
+Jane,Davis,jane.davis@example.org,11-05-2018,Engineering,137784,EMP1044
+David,Thomas,  david.thomas@example.org  ,05/23/2019,Operations,48834,EMP1045
+Sarah,Jackson,sarah.jackson@company.com,06/09/2021,R&D,126665,EMP1046
+Melissa,Jackson,melissa.jackson@example.org,10/07/2022,Customer Support,88045,EMP1047
+Michelle,Garcia,michelle.garcia@example.org,2021-08-08,  R&D  ,107330,EMP1048
+Amanda,Lopez,amanda.lopez@example.org,08/20/2016,HR,97995,EMP1049
